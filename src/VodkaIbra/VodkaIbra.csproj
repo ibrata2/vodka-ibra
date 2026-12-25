@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>VODKA IBRA</AssemblyName><RootNamespace>VodkaIbra</RootNamespace>
+    <Version>1.0.0</Version><Product>VODKA IBRA</Product><Authors>Ibrahim Al-Khazraji</Authors>
+    <Description>Independent Windows application library by IBRA Program.</Description>
+    <ApplicationIcon>Assets/ibra.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="Assets/ibra.ico" /></ItemGroup>
+</Project>
